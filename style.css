@@ -1,0 +1,44 @@
+
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+.food{
+    border: 2px solid rgb(80, 68, 68);
+    padding: 10px;
+    border-radius: 10px;
+}
+.food img{
+    width: 100%;
+}
+.card{
+    background-color: rgb(243, 195, 106);
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* media style */
+@media screen and (max-width: 576px) {
+    .container{
+        grid-template-columns: repeat(1, 1fr);
+    }
+.food{
+    background-color: aquamarine;
+    border-radius: 10px;
+}
+}
+
+@media screen and (min-width: 577px) and (max-width: 768px) {
+    .container{
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .food{
+    background-color: rgb(102, 120, 180);
+    border-radius: 10px;
+}
+}
